@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "litegateway"
+version = "1.0.0"
+description = "A lightweight, zero-dependency API gateway in pure Python"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Marcelo Sampaio" }]
+[project.scripts]
+litegateway = "litegateway.__main__:main"
+[tool.pytest.ini_options]
+testpaths = ["tests"]
