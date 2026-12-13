@@ -1,0 +1,10 @@
+{
+  "host": "127.0.0.1",
+  "port": 8080,
+  "api_keys": ["dev-only-change-me"],
+  "global_rate_limit_per_minute": 600,
+  "routes": [
+    {"prefix": "/api", "backends": ["http://127.0.0.1:9001"], "strip_prefix": true, "rate_limit_per_minute": 120},
+    {"prefix": "/secure", "backends": ["http://127.0.0.1:9001"], "require_auth": true}
+  ]
+}
